@@ -1,0 +1,50 @@
+[gd_scene format=4 uid="uid://bvdy7eyeej4gf"]
+
+[ext_resource type="Script" uid="uid://dk458g8s4mkgc" path="res://Scripts/Objects/breakable_block.gd" id="1_hxtq0"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_803vq"]
+size = Vector3(2, 1, 2)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_803vq"]
+albedo_color = Color(1, 0.77254903, 0, 1)
+
+[sub_resource type="ArrayMesh" id="ArrayMesh_hxtq0"]
+_surfaces = [{
+"aabb": AABB(-1.0028868, -0.5028868, -1.0028868, 2.0057735, 1.0057735, 2.0057735),
+"attribute_data": PackedByteArray("AAAAAAAAAACrqio/AAAAAKuqqj4AAAAAAACAPwAAAAAAAAAAAAAAP6uqKj8AAAA/q6qqPgAAAD8AAIA/AAAAP6uqqj4AAAAAAAAAAAAAAD+rqio/AAAAAKuqqj4AAAA/q6qqPgAAAD8AAAAAAACAP6uqKj8AAAA/q6qqPgAAgD+rqqo+AAAAP6uqKj8AAAA/q6oqPwAAAD8AAIA/AAAAP6uqqj4AAIA/q6oqPwAAgD+rqio/AACAPwAAgD8AAIA/"),
+"format": 34359742487,
+"index_count": 36,
+"index_data": PackedByteArray("AAAEAAIAAgAEAAYAAQAFAAMAAwAFAAcACAAMAAoACgAMAA4ACQANAAsACwANAA8AEAAUABIAEgAUABYAEQAVABMAEwAVABcA"),
+"primitive": 3,
+"uv_scale": Vector4(0, 0, 0, 0),
+"vertex_count": 24,
+"vertex_data": PackedByteArray("mF6AvzC9AD+YXoA/mF6APzC9AD+YXoC/mF6APzC9AD+YXoA/mF6AvzC9AD+YXoC/mF6AvzC9AL+YXoA/mF6APzC9AL+YXoC/mF6APzC9AL+YXoA/mF6AvzC9AL+YXoC/mF6APzC9AD+YXoA/mF6AvzC9AD+YXoC/mF6APzC9AD+YXoC/mF6AvzC9AD+YXoA/mF6APzC9AL+YXoA/mF6AvzC9AL+YXoC/mF6APzC9AL+YXoC/mF6AvzC9AL+YXoA/mF6APzC9AD+YXoA/mF6AvzC9AL+YXoA/mF6AvzC9AD+YXoA/mF6APzC9AL+YXoA/mF6APzC9AD+YXoC/mF6AvzC9AL+YXoC/mF6AvzC9AD+YXoC/mF6APzC9AL+YXoC//3//f////7//////AAD/v/9//3////+//////wAA/7//f/9/////v/////8AAP+//3//f////7//////AAD/v///AID/////AAAAgP9//7///wCA/////wAAAID/f/+///8AgP////8AAACA/3//v///AID/////AAAAgP9//78AgP//AAD/vwCAAAD///+/AID//wAA/78AgAAA////vwCA//8AAP+/AIAAAP///78AgP//AAD/vwCAAAD///+/")
+}]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_efjsm"]
+emission_enabled = true
+emission = Color(0, 1, 1, 1)
+emission_energy_multiplier = 10.0
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_803vq"]
+size = Vector3(2, 1, 2)
+
+[node name="Level0Carpet" type="StaticBody3D" unique_id=150951995 node_paths=PackedStringArray("ItemHighlightMesh")]
+collision_layer = 3
+collision_mask = 2
+script = ExtResource("1_hxtq0")
+ItemHighlightMesh = NodePath("MeshInstance3D/Outline")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1172203606]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+mesh = SubResource("BoxMesh_803vq")
+surface_material_override/0 = SubResource("StandardMaterial3D_803vq")
+
+[node name="Outline" type="MeshInstance3D" parent="MeshInstance3D" unique_id=892698844]
+visible = false
+mesh = SubResource("ArrayMesh_hxtq0")
+surface_material_override/0 = SubResource("StandardMaterial3D_efjsm")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1904623959]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+shape = SubResource("BoxShape3D_803vq")

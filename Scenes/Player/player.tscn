@@ -1,0 +1,282 @@
+[gd_scene format=3 uid="uid://cw3aiskbjhucs"]
+
+[ext_resource type="Script" uid="uid://b5700l0d2g8fb" path="res://Scenes/Player/player.gd" id="1_uvnfx"]
+[ext_resource type="Script" uid="uid://b8o5k1wkwcymc" path="res://Scenes/Player/Interaction/player_interaction_handler.gd" id="2_mtuoh"]
+[ext_resource type="Script" uid="uid://dq83f3acytol4" path="res://Scripts/Data/item_data.gd" id="3_htcer"]
+[ext_resource type="Script" uid="uid://cqywsqh8y2n8d" path="res://Scenes/Player/Inventory/inventory_handler.gd" id="6_dd0ac"]
+[ext_resource type="Texture2D" uid="uid://bpub8lm7mki5b" path="res://Assets/liquid pain.webp" id="8_gk6dx"]
+[ext_resource type="Texture2D" uid="uid://ba32k443y6mn3" path="res://Assets/axeimage.jpeg" id="8_oikmp"]
+[ext_resource type="PackedScene" uid="uid://becj6r34ihgjb" path="res://Scenes/Items/axe.tscn" id="9_74mp2"]
+[ext_resource type="PackedScene" uid="uid://bwdyly3mhufx4" path="res://Scenes/Items/liquid_pain.tscn" id="9_jhyir"]
+[ext_resource type="Texture2D" uid="uid://cposyrta3tk4f" path="res://Assets/protein bar.png" id="10_06tpx"]
+[ext_resource type="Texture2D" uid="uid://bvvkjgerqg61f" path="res://Assets/almondwater.jpg" id="10_oikmp"]
+[ext_resource type="PackedScene" uid="uid://cg8ixrb4gxuh7" path="res://Scenes/Items/almond_water.tscn" id="11_06tpx"]
+[ext_resource type="PackedScene" uid="uid://3k6pqo6jowec" path="res://Scenes/Items/protein_bar.tscn" id="11_7g0yx"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_uvnfx"]
+radius = 0.45
+
+[sub_resource type="Resource" id="Resource_oikmp"]
+script = ExtResource("3_htcer")
+ItemName = "Axe"
+Description = "cutting stuff"
+Icon = ExtResource("8_oikmp")
+ItemModelPrefab = ExtResource("9_74mp2")
+Stackable = false
+MaxStack = 1
+Type = 1
+metadata/_custom_type_script = "uid://dq83f3acytol4"
+
+[sub_resource type="Resource" id="Resource_7g0yx"]
+script = ExtResource("3_htcer")
+ItemName = "almond water"
+Description = "It's a nice refreshment
+but also revives some
+sanity"
+Icon = ExtResource("10_oikmp")
+ItemModelPrefab = ExtResource("11_06tpx")
+SanityAmount = 10.0
+ThirstAmount = 10.0
+Type = 2
+metadata/_custom_type_script = "uid://dq83f3acytol4"
+
+[sub_resource type="Resource" id="Resource_jlvik"]
+script = ExtResource("3_htcer")
+ItemName = "liquid pain"
+Description = "it tastes... funny, like
+watered down almond
+water"
+Icon = ExtResource("8_gk6dx")
+ItemModelPrefab = ExtResource("9_jhyir")
+SanityAmount = -5.0
+HealthAmount = -50.0
+ToxinAmount = 30.0
+Type = 2
+metadata/_custom_type_script = "uid://dq83f3acytol4"
+
+[sub_resource type="Resource" id="Resource_dey5f"]
+script = ExtResource("3_htcer")
+ItemName = "protein bar"
+Description = "i know you love protein
+i love protein too."
+Icon = ExtResource("10_06tpx")
+ItemModelPrefab = ExtResource("11_7g0yx")
+HealthAmount = -1.0
+HungerAmount = 10.0
+ThirstAmount = -4.0
+Type = 2
+metadata/_custom_type_script = "uid://dq83f3acytol4"
+
+[sub_resource type="SeparationRayShape3D" id="SeparationRayShape3D_mtuoh"]
+length = 3.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mtuoh"]
+bg_color = Color(0, 0.0073317424, 0.13940644, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.093954556, 0.030557444, 0.5801081, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jlvik"]
+bg_color = Color(0, 0.007843138, 0.14117648, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.09411765, 0.03137255, 0.5803922, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_oikmp"]
+bg_color = Color(1, 0, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jhyir"]
+bg_color = Color(0, 0.007843138, 0.14117648, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.09411765, 0.03137255, 0.5803922, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_74mp2"]
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_gk6dx"]
+bg_color = Color(0, 0.007843138, 0.14117648, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.09411765, 0.03137255, 0.5803922, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_06tpx"]
+bg_color = Color(0.5781947, 0.57819486, 0, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7g0yx"]
+bg_color = Color(0, 0.7529412, 1, 1)
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[node name="Player" type="CharacterBody3D" unique_id=1138560888 groups=["player"]]
+script = ExtResource("1_uvnfx")
+
+[node name="StandUpCheck" type="RayCast3D" parent="." unique_id=1722701844]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
+target_position = Vector3(0, 1, 0)
+
+[node name="StandingCollisionShape" type="CollisionShape3D" parent="." unique_id=1067530896]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+shape = SubResource("CapsuleShape3D_uvnfx")
+
+[node name="Head" type="Node3D" parent="." unique_id=449186150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.7, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1861203869]
+fov = 90.0
+
+[node name="PlayerInteractionHandler" type="Area3D" parent="Head/Camera3D" unique_id=1905300155 node_paths=PackedStringArray("InventoryUI")]
+collision_layer = 0
+collision_mask = 2
+script = ExtResource("2_mtuoh")
+ItemTypes = Array[ExtResource("3_htcer")]([SubResource("Resource_oikmp"), SubResource("Resource_7g0yx"), SubResource("Resource_jlvik"), SubResource("Resource_dey5f")])
+InventoryUI = NodePath("../../../UI/InventoryUI")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="Head/Camera3D/PlayerInteractionHandler" unique_id=1062712406]
+transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.742278e-08, 0, 0)
+shape = SubResource("SeparationRayShape3D_mtuoh")
+
+[node name="UI" type="Node" parent="." unique_id=123912628]
+
+[node name="InventoryUI" type="Control" parent="UI" unique_id=1630414203 node_paths=PackedStringArray("PlayerBody", "InventoryGrid", "title", "description")]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("6_dd0ac")
+PlayerBody = NodePath("../..")
+CollisionMask = 1
+ItemSlotsCount = 40
+InventoryGrid = NodePath("Panel/MarginContainer/GridContainer")
+title = NodePath("title")
+description = NodePath("description")
+
+[node name="Panel" type="Panel" parent="UI/InventoryUI" unique_id=671298353]
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 61.0
+offset_top = -597.0
+offset_right = 410.0
+offset_bottom = -42.0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_mtuoh")
+
+[node name="MarginContainer" type="MarginContainer" parent="UI/InventoryUI/Panel" unique_id=433899912]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/margin_left = 5
+theme_override_constants/margin_top = 5
+theme_override_constants/margin_right = 5
+theme_override_constants/margin_bottom = 5
+
+[node name="GridContainer" type="GridContainer" parent="UI/InventoryUI/Panel/MarginContainer" unique_id=266930894]
+layout_mode = 2
+size_flags_horizontal = 4
+columns = 5
+
+[node name="title" type="Label" parent="UI/InventoryUI" unique_id=481741498]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 51.0
+offset_right = 473.0
+offset_bottom = 74.0
+theme_override_colors/font_color = Color(0.09411765, 0.03137255, 0.5803922, 1)
+
+[node name="description" type="Label" parent="UI/InventoryUI" unique_id=2037577955]
+layout_mode = 0
+offset_left = 422.0
+offset_top = 79.0
+offset_right = 516.0
+offset_bottom = 102.0
+theme_override_colors/font_color = Color(0.09411765, 0.03137255, 0.5803922, 1)
+
+[node name="Bars" type="Node" parent="UI" unique_id=1159168513]
+
+[node name="HealthBar" type="ProgressBar" parent="UI/Bars" unique_id=2141206869]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -509.0
+offset_top = 12.0
+offset_right = -9.0
+offset_bottom = 39.0
+grow_horizontal = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_jlvik")
+theme_override_styles/fill = SubResource("StyleBoxFlat_oikmp")
+fill_mode = 1
+
+[node name="SanityBar" type="ProgressBar" parent="UI/Bars" unique_id=639271105]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -509.0
+offset_top = 56.0
+offset_right = -9.0
+offset_bottom = 83.0
+grow_horizontal = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_jhyir")
+theme_override_styles/fill = SubResource("StyleBoxFlat_74mp2")
+fill_mode = 1
+
+[node name="HungerBar" type="ProgressBar" parent="UI/Bars" unique_id=2037906128]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -509.0
+offset_top = 97.0
+offset_right = -9.0
+offset_bottom = 124.0
+grow_horizontal = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_gk6dx")
+theme_override_styles/fill = SubResource("StyleBoxFlat_06tpx")
+fill_mode = 1
+
+[node name="ThirstBar" type="ProgressBar" parent="UI/Bars" unique_id=1664800270]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -509.0
+offset_top = 138.0
+offset_right = -9.0
+offset_bottom = 165.0
+grow_horizontal = 0
+theme_override_styles/background = SubResource("StyleBoxFlat_gk6dx")
+theme_override_styles/fill = SubResource("StyleBoxFlat_7g0yx")
+fill_mode = 1
+
+[connection signal="OnItemPickedUp" from="Head/Camera3D/PlayerInteractionHandler" to="UI/InventoryUI" method="PickupItem"]
+[connection signal="body_entered" from="Head/Camera3D/PlayerInteractionHandler" to="Head/Camera3D/PlayerInteractionHandler" method="OnObjectEnteredArea"]
+[connection signal="body_exited" from="Head/Camera3D/PlayerInteractionHandler" to="Head/Camera3D/PlayerInteractionHandler" method="OnObjectExitedArea"]

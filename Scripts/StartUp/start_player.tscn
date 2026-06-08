@@ -1,0 +1,94 @@
+[gd_scene format=3 uid="uid://ceknew5w11dfc"]
+
+[ext_resource type="Script" uid="uid://dlth2sh1yprj3" path="res://Scripts/StartUp/start_player.gd" id="1_ykm83"]
+
+[node name="StartPlayer" type="Node2D" unique_id=1681595887]
+script = ExtResource("1_ykm83")
+
+[node name="Panel" type="Panel" parent="." unique_id=600939034]
+offset_right = 1177.0
+offset_bottom = 667.0
+
+[node name="NameInput" type="LineEdit" parent="Panel" unique_id=1097621762]
+layout_mode = 0
+offset_left = 854.0
+offset_top = 38.0
+offset_right = 922.5
+offset_bottom = 83.0
+scale = Vector2(3.4554737, 1.521397)
+
+[node name="CreateButton" type="Button" parent="Panel" unique_id=98096536]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 29.0
+offset_right = 265.0
+offset_bottom = 98.0
+text = "create player save"
+
+[node name="Slot1Button" type="Button" parent="Panel" unique_id=1396466534]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 106.0
+offset_right = 265.0
+offset_bottom = 175.0
+text = "empty slot
+"
+
+[node name="Slot2Button" type="Button" parent="Panel" unique_id=907636129]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 183.0
+offset_right = 265.0
+offset_bottom = 252.0
+text = "empty slot
+"
+
+[node name="Slot3Button" type="Button" parent="Panel" unique_id=1818948845]
+layout_mode = 0
+offset_left = 28.0
+offset_top = 258.0
+offset_right = 265.0
+offset_bottom = 327.0
+text = "empty slot
+"
+
+[node name="StartButton" type="Button" parent="Panel" unique_id=34384487]
+layout_mode = 0
+offset_left = 858.0
+offset_top = 539.0
+offset_right = 1095.0
+offset_bottom = 608.0
+text = "Start"
+
+[node name="BIN1" type="Button" parent="Panel" unique_id=852657029]
+layout_mode = 0
+offset_left = 273.0
+offset_top = 106.0
+offset_right = 339.0
+offset_bottom = 175.0
+text = "bin"
+
+[node name="BIN2" type="Button" parent="Panel" unique_id=1229316781]
+layout_mode = 0
+offset_left = 273.0
+offset_top = 183.0
+offset_right = 339.0
+offset_bottom = 252.0
+text = "bin"
+
+[node name="BIN3" type="Button" parent="Panel" unique_id=531720174]
+layout_mode = 0
+offset_left = 273.0
+offset_top = 258.0
+offset_right = 339.0
+offset_bottom = 327.0
+text = "bin"
+
+[connection signal="pressed" from="Panel/CreateButton" to="." method="_on_create_button_pressed"]
+[connection signal="pressed" from="Panel/Slot1Button" to="." method="_on_slot_button_1_pressed"]
+[connection signal="pressed" from="Panel/Slot2Button" to="." method="_on_slot_button_2_pressed"]
+[connection signal="pressed" from="Panel/Slot3Button" to="." method="_on_slot_button_3_pressed"]
+[connection signal="pressed" from="Panel/StartButton" to="." method="_on_start_button_pressed"]
+[connection signal="pressed" from="Panel/BIN1" to="." method="_on_bin_1_pressed"]
+[connection signal="pressed" from="Panel/BIN2" to="." method="_on_bin_2_pressed"]
+[connection signal="pressed" from="Panel/BIN3" to="." method="_on_bin_3_pressed"]

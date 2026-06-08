@@ -1,0 +1,50 @@
+[gd_scene format=3 uid="uid://cvoti8bw3vag5"]
+
+[ext_resource type="Script" uid="uid://c7ykww10e0ogk" path="res://main_menu.gd" id="1_5n34g"]
+
+[node name="MainMenu" type="Node2D" unique_id=1291348694]
+script = ExtResource("1_5n34g")
+
+[node name="Panel" type="Panel" parent="." unique_id=1035272222]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="buttons" type="Control" parent="." unique_id=1352500975]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 412.0
+offset_top = 175.0
+offset_right = 452.0
+offset_bottom = 215.0
+
+[node name="Play" type="Button" parent="buttons" unique_id=629107459]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 78.0
+offset_right = 308.0
+offset_bottom = 128.0
+text = "Play"
+
+[node name="Options" type="Button" parent="buttons" unique_id=562604869]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 150.0
+offset_right = 308.0
+offset_bottom = 200.0
+text = "Options
+"
+
+[node name="Quit" type="Button" parent="buttons" unique_id=1573149183]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 222.0
+offset_right = 308.0
+offset_bottom = 272.0
+text = "Quit"
+
+[connection signal="pressed" from="buttons/Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="buttons/Options" to="." method="_on_options_pressed"]
+[connection signal="pressed" from="buttons/Quit" to="." method="_on_quit_pressed"]

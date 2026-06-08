@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://dkl0s1onwgdvs"]
+
+[ext_resource type="Script" uid="uid://jg3q63m83rhb" path="res://Scenes/Player/Inventory/inventory_slot.gd" id="1_rx17c"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1h2uy"]
+bg_color = Color(0.013738099, 6.016344e-08, 0.21239215, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0.17254902, 1, 1)
+shadow_color = Color(0, 0, 0, 0.109804)
+shadow_size = 1
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_faiu1"]
+bg_color = Color(0.046656713, 0, 0.36660314, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 1, 1)
+shadow_color = Color(0, 0, 0, 0.109804)
+shadow_size = 1
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hosvb"]
+bg_color = Color(0.030584157, 0, 0.29733124, 1)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0, 0, 1, 1)
+border_blend = true
+shadow_color = Color(0, 0, 0, 0.109804)
+shadow_size = 1
+shadow_offset = Vector2(0, 2)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_w031c"]
+bg_color = Color(1, 0.7411765, 0.2509804, 0.67058825)
+
+[node name="InventorySlot" type="Button" unique_id=44497921 node_paths=PackedStringArray("EquippedHighlight", "IconSlot")]
+custom_minimum_size = Vector2(64, 64)
+offset_right = 64.0
+offset_bottom = 64.0
+focus_mode = 0
+theme_override_styles/normal = SubResource("StyleBoxFlat_1h2uy")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_faiu1")
+theme_override_styles/hover = SubResource("StyleBoxFlat_hosvb")
+script = ExtResource("1_rx17c")
+EquippedHighlight = NodePath("EquipedHighlight")
+IconSlot = NodePath("TextureRect")
+
+[node name="EquipedHighlight" type="Panel" parent="." unique_id=921917863]
+visible = false
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_w031c")
+
+[node name="TextureRect" type="TextureRect" parent="." unique_id=165110527]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+expand_mode = 1
+
+[node name="Stack" type="Label" parent="." unique_id=156109407]
+layout_mode = 0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = 43.0
+offset_bottom = 26.0
+scale = Vector2(1, 0.9791716)
+theme_override_colors/font_color = Color(0.39864197, 0.5874271, 1, 1)
