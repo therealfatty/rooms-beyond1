@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Rooms Beyond"
-run/main_scene="uid://cvoti8bw3vag5"
+run/main_scene="uid://ceknew5w11dfc"
 config/features=PackedStringArray("4.6", "Forward Plus")
 config/icon="res://icon.svg"
 

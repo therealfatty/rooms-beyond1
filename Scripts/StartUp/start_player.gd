@@ -137,5 +137,5 @@ func _on_start_button_pressed():
 	print("Loading scene...")
 
 	get_tree().change_scene_to_file(
-		"res://Scenes/Levels/level_0_treshhold.tscn"
+		"res://Scenes/Levels/level0/level_0_treshhold.tscn"
 	)

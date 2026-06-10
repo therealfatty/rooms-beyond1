@@ -1,4 +1,4 @@
-[gd_scene format=3 uid="uid://ebd01p17vp0"]
+[gd_scene format=3 uid="uid://cjhcqnpyaxedj"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_o3t60"]
 size = Vector3(2, 1, 2)
@@ -6,16 +6,16 @@ size = Vector3(2, 1, 2)
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_573ea"]
 albedo_color = Color(0.5370113, 0.5370113, 0.5370113, 1)
 
-[sub_resource type="BoxMesh" id="BoxMesh_uf84d"]
+[sub_resource type="BoxMesh" id="BoxMesh_on8eu"]
 size = Vector3(1.95, 0.1, 1.95)
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_cb5p2"]
-albedo_color = Color(0.83889705, 0.83889705, 0.838897, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_uenn5"]
+albedo_color = Color(0.8175213, 0.8175213, 0.81752115, 1)
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1u6h3"]
 size = Vector3(2, 1, 2)
 
-[node name="Level0Carpet" type="StaticBody3D" unique_id=150951995]
+[node name="Level0Light-BlackoutZone" type="StaticBody3D" unique_id=150951995]
 collision_layer = 3
 collision_mask = 3
 
@@ -26,8 +26,8 @@ surface_material_override/0 = SubResource("StandardMaterial3D_573ea")
 
 [node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=556211766]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.03589052, 0)
-mesh = SubResource("BoxMesh_uf84d")
-surface_material_override/0 = SubResource("StandardMaterial3D_cb5p2")
+mesh = SubResource("BoxMesh_on8eu")
+surface_material_override/0 = SubResource("StandardMaterial3D_uenn5")
 
 [node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1904623959]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)

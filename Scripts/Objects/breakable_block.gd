@@ -1,14 +1,16 @@
 extends StaticBody3D
 class_name BreakableBlock
 
-@export var ItemHighlightMesh : MeshInstance3D
+@export var BlockHighlightMesh : MeshInstance3D
 @export var Health : int = 3
 
 func GainFocus():
-	ItemHighlightMesh.visible = true
+	if BlockHighlightMesh:
+		BlockHighlightMesh.visible = true
 
 func LoseFocus():
-	ItemHighlightMesh.visible = false
+	if BlockHighlightMesh:
+		BlockHighlightMesh.visible = false
 
 func Damage(amount : int):
 	Health -= amount

@@ -161,6 +161,8 @@ InventoryUI = NodePath("../../../UI/InventoryUI")
 transform = Transform3D(-1, 0, -8.742278e-08, 0, 1, 0, 8.742278e-08, 0, -1, -8.742278e-08, 0, 0)
 shape = SubResource("SeparationRayShape3D_mtuoh")
 
+[node name="SpotLight3D" type="SpotLight3D" parent="Head/Camera3D" unique_id=1290461741]
+
 [node name="UI" type="Node" parent="." unique_id=123912628]
 
 [node name="InventoryUI" type="Control" parent="UI" unique_id=1630414203 node_paths=PackedStringArray("PlayerBody", "InventoryGrid", "title", "description")]

@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://dsoor8h5ngmw5"]
+
+[ext_resource type="Script" uid="uid://b4c2y46tawtab" path="res://Scenes/Levels/level0/level_0_treshhold.gd" id="1_pl8vb"]
+[ext_resource type="PackedScene" uid="uid://b082ew7sr676d" path="res://Scenes/Levels/level0/Roomslvl0/room_1_level_0.tscn" id="2_y0hup"]
+[ext_resource type="PackedScene" uid="uid://becj6r34ihgjb" path="res://Scenes/Items/axe.tscn" id="3_y0hup"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_vtp86"]
+
+[sub_resource type="Sky" id="Sky_go6vs"]
+sky_material = SubResource("ProceduralSkyMaterial_vtp86")
+
+[sub_resource type="Environment" id="Environment_vtp86"]
+background_mode = 2
+sky = SubResource("Sky_go6vs")
+
+[node name="Level0-Treshhold" type="Node3D" unique_id=488374895]
+script = ExtResource("1_pl8vb")
+StartRoom = ExtResource("2_y0hup")
+RoomScenes = Array[PackedScene]([ExtResource("2_y0hup")])
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=994775506]
+environment = SubResource("Environment_vtp86")
+
+[node name="Text" type="Node2D" parent="." unique_id=1858911435]
+
+[node name="Biome" type="Label" parent="Text" unique_id=1451655814]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Axe" parent="." unique_id=943833632 instance=ExtResource("3_y0hup")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, -1)

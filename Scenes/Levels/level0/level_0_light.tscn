@@ -1,21 +1,22 @@
 [gd_scene format=3 uid="uid://c3nxkj6jo8e6u"]
 
+[ext_resource type="AudioStream" uid="uid://llfnr37wbftr" path="res://Assets/The+Backrooms.wav" id="1_o2eqs"]
+[ext_resource type="Script" uid="uid://cj0msx8tjc14d" path="res://Scenes/Levels/level0/floresant_light_level_0.gd" id="2_4a2fd"]
+
 [sub_resource type="BoxMesh" id="BoxMesh_o3t60"]
-size = Vector3(2, 1, 2)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_573ea"]
 albedo_color = Color(0.5370113, 0.5370113, 0.5370113, 1)
 
 [sub_resource type="BoxMesh" id="BoxMesh_qwiop"]
-size = Vector3(1.95, 0.1, 1.95)
+size = Vector3(0.95, 0.1, 0.95)
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_o2eqs"]
 emission_enabled = true
-emission = Color(1, 1, 1, 1)
+emission = Color(0.9999985, 0.9947745, 0.6225553, 1)
 emission_energy_multiplier = 6.0
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_1u6h3"]
-size = Vector3(2, 1, 2)
 
 [node name="Level0Light" type="StaticBody3D" unique_id=150951995]
 collision_layer = 3
@@ -36,4 +37,14 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
 shape = SubResource("BoxShape3D_1u6h3")
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=37290889]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.4376849, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.8278959, 0)
+light_color = Color(1, 0.9098039, 0, 1)
+light_energy = 1.5
+light_volumetric_fog_energy = 3.0
+omni_range = 10.0
+
+[node name="FloresantLightLevel0" type="AudioStreamPlayer3D" parent="OmniLight3D" unique_id=1386739247]
+stream = ExtResource("1_o2eqs")
+volume_db = -15.67
+autoplay = true
+script = ExtResource("2_4a2fd")

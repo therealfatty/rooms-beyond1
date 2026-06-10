@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://crrh3o8bspc0r"]
 
 [ext_resource type="PackedScene" uid="uid://cw3aiskbjhucs" path="res://Scenes/Player/player.tscn" id="1_vwmrw"]
-[ext_resource type="PackedScene" uid="uid://bvdy7eyeej4gf" path="res://Scenes/Blocks/level_0_carpet.tscn" id="4_curn0"]
+[ext_resource type="PackedScene" uid="uid://bvdy7eyeej4gf" path="res://Scenes/Levels/level0/level_0_carpet.tscn" id="4_curn0"]
 [ext_resource type="PackedScene" uid="uid://becj6r34ihgjb" path="res://Scenes/Items/axe.tscn" id="5_5a2vh"]
 [ext_resource type="PackedScene" uid="uid://bwdyly3mhufx4" path="res://Scenes/Items/liquid_pain.tscn" id="5_8cf2b"]
 [ext_resource type="PackedScene" uid="uid://cg8ixrb4gxuh7" path="res://Scenes/Items/almond_water.tscn" id="5_dd7w7"]
